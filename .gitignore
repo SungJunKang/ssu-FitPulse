@@ -1,0 +1,25 @@
+# 환경변수 & 시크릿
+.env
+.env.*
+!.env.example
+
+# 빌드 및 의존성
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+
+# 배포·로컬 설정 캐시
+.vercel/
+frontend/.vercel/
+.supabase/
+.DS_Store
+
+# 문서 및 테스트용 파일
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+fitpulse-ai-product.html
+supabase/.temp/
