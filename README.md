@@ -19,16 +19,16 @@
 ## 📸 주요 화면
 
 ### 홈 대시보드 (체성분 추이 · 목표 칼로리 요약)
-![홈 대시보드](./docs/images/main.jpg)
+![홈 대시보드](./docs/images/main.png)
 
 ### 핵심 기능 화면
 | 인바디 결과지 AI 스캔 · 기록 관리 | AI 전담 코치 · 장기 기억 자동 연동 |
 | :---: | :---: |
-| ![인바디 기록](./docs/images/inbody.jpg) | ![AI 코치](./docs/images/aicoach.jpg) |
+| ![인바디 기록](./docs/images/inbody.png) | ![AI 코치](./docs/images/aicoach.png) |
 
 | 목표 칼로리 기반 하루 식단 플랜 | 기저질환 · 알레르기 반영 맞춤 영양제 추천 |
 | :---: | :---: |
-| ![하루 식단](./docs/images/diet.jpg) | ![영양제 추천](./docs/images/supplement.jpg) |
+| ![하루 식단](./docs/images/diet.png) | ![영양제 추천](./docs/images/supplement.png) |
 
 ---
 
@@ -156,22 +156,4 @@ fitpulse-ai/
         ├── api-proxy/           # 백엔드 API 보안 프록시
         ├── coach-agent/         # Function Calling · SSE AI 코치 에이전트
         └── recommend-agent/     # 운동 · 식단 · 영양제 맞춤 플랜 에이전트
-```
-
----
-
-## 🚀 로컬 실행 방법
-
-### 1. 프론트엔드 실행
-```bash
-cd frontend
-cp .env.example .env   # VITE_SUPABASE_URL 등 환경변수 입력
-npm install
-npm run dev
-```
-
-### 2. Supabase Edge Functions 배포 (선택)
-```bash
-supabase secrets set GEMINI_API_KEY=<YOUR_KEY> HEALTH_API_BASE_URL=<UPSTREAM_URL>
-supabase functions deploy api-proxy recommend-agent coach-agent
 ```
