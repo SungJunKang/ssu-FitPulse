@@ -157,3 +157,30 @@ fitpulse-ai/
         ├── coach-agent/         # Function Calling · SSE AI 코치 에이전트
         └── recommend-agent/     # 운동 · 식단 · 영양제 맞춤 플랜 에이전트
 ```
+
+---
+
+## 🚀 실행 가이드
+
+### 1. 배포된 서비스 바로 실행하기 (권장)
+별도의 환경변수나 API 키 설정 없이 배포된 웹 앱에서 모든 기능을 바로 확인할 수 있습니다.
+
+- **접속 주소:** https://fitpulse-aicoach.vercel.app/
+- **테스트 계정 (가상 인바디 4건 · 맞춤 플랜 · AI 기억 사전 세팅 완료):**
+  - 이메일: `demo.minsoo@fitpulse.kr`
+  - 비밀번호: `DemoUser1234!`
+  *(신규 회원가입을 통해 빈 계정에서 인바디 사진 OCR 스캔부터 직접 테스트하는 것도 가능합니다.)*
+
+---
+
+### 2. 로컬 환경에서 실행하기
+
+#### 사전 요구사항
+- Node.js `v18` 이상 및 `npm`
+- (Edge Functions 직접 배포 시) Supabase CLI
+
+#### ① 저장소 클론 및 프론트엔드 패키지 설치
+```bash
+git clone [https://github.com/SungJunKang/ssu-FitPulse.git](https://github.com/SungJunKang/ssu-FitPulse.git)
+cd ssu-FitPulse/frontend
+npm install
